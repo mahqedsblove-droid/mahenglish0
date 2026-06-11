@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahdiyar English Academy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+margin:0;
+font-family:Vazirmatn;
+background:linear-gradient(135deg,#00b09b,#96c93d);
+color:white;
+}
+
+/* NAV */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:14px 18px;
+background:rgba(0,0,0,0.2);
+backdrop-filter:blur(10px);
+position:sticky;
+top:0;
+z-index:10;
+}
+
+nav b{font-size:15px}
+
+.links a{
+color:white;
+text-decoration:none;
+margin:0 5px;
+padding:6px 10px;
+background:rgba(255,255,255,0.15);
+border-radius:10px;
+font-size:12px;
+}
+
+/* HERO */
+.hero{
+text-align:center;
+padding:80px 20px 40px;
+}
+
+.hero h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.hero p{
+opacity:0.9;
+max-width:600px;
+margin:auto;
+line-height:1.7;
+}
+
+/* CTA */
+.cta{
+margin-top:20px;
+padding:12px 25px;
+background:#064e3b;
+border:none;
+border-radius:12px;
+color:white;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* CARDS */
+section{
+padding:40px 20px;
+text-align:center;
+}
+
+.card{
+background:rgba(255,255,255,0.15);
+padding:16px;
+margin:10px auto;
+border-radius:15px;
+max-width:520px;
+backdrop-filter:blur(10px);
+}
+
+/* INPUT */
+input,textarea{
+width:90%;
+padding:12px;
+margin:6px;
+border:none;
+border-radius:10px;
+outline:none;
+}
+
+button{
+padding:12px 22px;
+border:none;
+border-radius:10px;
+background:#064e3b;
+color:white;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* POPUP */
+.popup{
+position:fixed;
+inset:0;
+background:rgba(0,0,0,0.85);
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:9999;
+}
+
+.popup-content{
+background:white;
+color:black;
+padding:25px;
+border-radius:15px;
+width:300px;
+text-align:center;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+<div class="popup-content">
+<h2>Word of the Day</h2>
+<p><b>Consistency</b></p>
+<p>Doing something regularly</p>
+<p>پیوستگی / استمرار</p>
+<p>🔥 یادگیری واقعی از همین امروز شروع میشه</p>
+<button onclick="closePopup()">شروع</button>
+</div>
+</div>
+
+<!-- NAV -->
+<nav>
+<b>Mahdiyar Academy</b>
+
+<div class="links">
+<a href="https://rubika.ir/@mahqede" target="_blank">Rubika</a>
+<a href="https://t.me/mahenglish" target="_blank">Telegram</a>
+<a href="https://eitaa.com/mahenglish" target="_blank">Eitaa</a>
+</div>
+</nav>
+
+<!-- HERO (IMPROVED) -->
+<div class="hero">
+<h1>یادگیری زبان انگلیسی، واقعی و بدون حفظ کردن</h1>
+
+<p>
+من مهدیار قربانی هستم — مدرس زبان انگلیسی با ۴ سال تجربه.
+روش من فرق دارد:  
+🎬 یادگیری با فیلم و سریال  
+🗣 تبدیل زبان به مکالمه واقعی  
+⚡ ساخت اعتماد به نفس در صحبت کردن  
+</p>
+
+<button class="cta" onclick="document.getElementById('apply').scrollIntoView({behavior:'smooth'})">
+رزرو جلسه مشاوره رایگان
+</button>
+</div>
+
+<!-- VALUE SECTION -->
+<section>
+<div class="card">📚 ۴ سال سابقه تدریس زبان انگلیسی</div>
+<div class="card">🎓 دانشجوی مترجمی زبان انگلیسی</div>
+<div class="card">🧠 روش آموزش طبیعی بدون حفظ کردن</div>
+<div class="card">🎬 استفاده از فیلم، سریال و موسیقی</div>
+<div class="card">⚡ برنامه شخصی برای هر زبان‌آموز</div>
+</section>
+
+<!-- WHY THIS WORKS -->
+<section>
+<h2>چرا این روش جواب می‌دهد؟</h2>
+
+<div class="card">🔹 چون زبان مثل کتاب حفظ نمی‌شود، باید شنیده و استفاده شود</div>
+<div class="card">🔹 مغز با داستان و فیلم بهتر یاد می‌گیرد</div>
+<div class="card">🔹 تمرکز روی مکالمه واقعی نه تست</div>
+</section>
+
+<!-- APPLY -->
+<section id="apply">
+<h2>درخواست کلاس</h2>
+
+<div class="card">اولین مشاوره رایگان 🎁</div>
+
+<input id="name" placeholder="نام">
+<input id="phone" placeholder="شماره تماس">
+<textarea id="msg" placeholder="هدف یادگیری شما"></textarea>
+
+<button onclick="send()">ارسال درخواست</button>
+</section>
+
+<!-- CONTACT -->
+<section>
+<div class="card">
+📲 ارتباط سریع  
+<br><br>
+روبیکا: @mahqede  
+<br>
+تلگرام: @mahenglish  
+<br>
+ایتا: @mahenglish
+</div>
+</section>
+
+<script>
+
+function closePopup(){
+document.getElementById("popup").style.display="none";
+}
+
+/* SEND */
+function send(){
+window.open("https://rubika.ir/@mahqede","_blank");
+}
+
+</script>
+
+</body>
+</html>
